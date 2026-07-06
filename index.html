@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home | TAMCO Tanzania</title>
+<meta name="description" content="Tanzania Agroforestry &amp; Marine Conservation Organisation — enhancing sustainable livelihoods and preventing biodiversity loss across Tanzania.">
+<meta property="og:title" content="Home | TAMCO Tanzania">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tamco.or.tz">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+</head>
+<body>
+<!-- SEARCH OVERLAY -->
+<div id="search-overlay">
+  <div class="search-box">
+    <div style="display:flex;align-items:center;gap:12px;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6b7c70" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input type="text" id="search-input" placeholder="Search TAMCO…" autocomplete="off">
+      <button onclick="closeSearch()" style="background:none;border:none;cursor:pointer;color:#6b7c70;font-size:1.4rem;line-height:1;">×</button>
+    </div>
+    <div class="search-results" id="search-results"></div>
+  </div>
+</div>
+<!-- MOBILE NAV -->
+<div class="mobile-nav-overlay" id="mobile-nav-overlay" onclick="closeMobileNav()"></div>
+<div class="mobile-nav-panel" id="mobile-nav-panel">
+  <button class="mobile-nav-close" onclick="closeMobileNav()">×</button>
+  <a class="mobile-nav-linkactive" href="index.html">🏠 Home</a>
+  <div class="mobile-nav-divider"></div>
+  <div class="mobile-nav-group-title">About</div>
+  <a class="mobile-nav-sublink" href="about/index.html">About Us</a>
+  <a class="mobile-nav-sublink" href="about/mission.html">Our Mission</a>
+  <a class="mobile-nav-sublink" href="about/vision.html">Our Vision</a>
+  <div class="mobile-nav-divider"></div>
+  <div class="mobile-nav-group-title">Programs</div>
+  <a class="mobile-nav-sublink" href="programs/index.html">All Programs</a>
+  <a class="mobile-nav-sublink" href="programs/agriculture.html">Smart Agriculture</a>
+  <a class="mobile-nav-sublink" href="programs/mangrove.html">Mangrove Restoration</a>
+  <a class="mobile-nav-sublink" href="programs/agroforestry.html">Agroforestry</a>
+  <a class="mobile-nav-sublink" href="programs/livelihood.html">Livelihood Support</a>
+  <div class="mobile-nav-divider"></div>
+  <a class="mobile-nav-link" href="impact/index.html">📊 Impact</a>
+  <a class="mobile-nav-link" href="news/index.html">📰 News &amp; Events</a>
+  <a class="mobile-nav-link" href="contact/index.html">📞 Contact</a>
+  <div class="mobile-nav-divider"></div>
+  <a class="btn btn-accent" href="contact/index.html" style="justify-content:center;margin-top:8px;">Get Involved</a>
+</div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <img src="assets/img_02.png" alt="TAMCO Logo">
+      <div class="nav-logo-text">
+        <span class="nav-logo-name">TAMCO</span>
+        <span class="nav-logo-sub">Tanzania · Conservation</span>
+      </div>
+    </a>
+    <ul class="nav-menu">
+      <li class="nav-item"><a class="nav-linkactive" href="index.html">Home</a></li>
+      <li class="nav-item has-dropdown">
+        <a class="nav-link" href="about/index.html">About <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></a>
+        <div class="dropdown">
+          <a href="about/index.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg> About Us</a>
+          <a href="about/mission.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> Our Mission</a>
+          <a href="about/vision.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg> Our Vision</a>
+        </div>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a class="nav-link" href="programs/index.html">Programs <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></a>
+        <div class="dropdown">
+          <a href="programs/agriculture.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg> Smart Agriculture</a>
+          <a href="programs/mangrove.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg> Mangrove Restoration</a>
+          <a href="programs/agroforestry.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="5" r="3"/><path d="M6.75 12.5a6 6 0 0010.5 0"/><path d="M12 8v13"/></svg> Agroforestry</a>
+          <a href="programs/livelihood.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg> Livelihood Support</a>
+        </div>
+      </li>
+      <li class="nav-item"><a class="nav-link" href="impact/index.html">Impact</a></li>
+      <li class="nav-item"><a class="nav-link" href="news/index.html">News &amp; Events</a></li>
+      <li class="nav-item"><a class="nav-link" href="contact/index.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-search-btn" onclick="openSearch()">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </button>
+      <a href="contact/index.html" class="btn btn-accent nav-cta">Get Involved</a>
+    </div>
+    <button class="hamburger" onclick="openMobileNav()"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<style>
+  #hero{min-height:100vh;background:linear-gradient(135deg,rgba(26,58,42,.82) 0%,rgba(45,90,61,.65) 50%,rgba(74,140,92,.45) 100%),url('assets/img_03.jpg') center/cover no-repeat;display:flex;align-items:center;position:relative;overflow:hidden;padding-top:72px;}
+  .hero-texture{position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Ccircle cx='30' cy='30' r='1' fill='rgba(255,255,255,0.04)'/%3E%3C/svg%3E");pointer-events:none;}
+  .hero-content{position:relative;z-index:1;padding:80px 0;}
+  .hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);color:var(--mint);padding:7px 16px;border-radius:50px;font-size:.82rem;font-weight:500;letter-spacing:.05em;text-transform:uppercase;margin-bottom:32px;backdrop-filter:blur(8px);}
+  .hero-badge-dot{width:6px;height:6px;background:var(--sage);border-radius:50%;animation:pulse 2s infinite;}
+  @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.6;transform:scale(1.3)}}
+  .hero-title{font-size:clamp(2.8rem,6vw,5rem);font-weight:700;color:var(--white);line-height:1.05;max-width:720px;margin-bottom:24px;}
+  .hero-title em{font-style:italic;color:var(--mint);}
+  .hero-desc{font-size:1.15rem;color:rgba(255,255,255,.78);line-height:1.7;max-width:520px;margin-bottom:48px;}
+  .hero-buttons{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:64px;}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:40px;padding-top:40px;border-top:1px solid rgba(255,255,255,.15);}
+  .hero-stat-num{font-family:'Fraunces',serif;font-size:2.2rem;font-weight:700;color:var(--white);line-height:1;}
+  .hero-stat-label{font-size:.85rem;color:rgba(255,255,255,.6);margin-top:4px;}
+  .hero-scroll{position:absolute;bottom:40px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;color:rgba(255,255,255,.5);font-size:.75rem;text-transform:uppercase;letter-spacing:.1em;animation:float 3s ease-in-out infinite;}
+  @keyframes float{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(-8px)}}
+  .scroll-line{width:1px;height:40px;background:linear-gradient(to bottom,rgba(255,255,255,.5),transparent);}
+  #impact-section{background:var(--forest);position:relative;overflow:hidden;}
+  .impact-bg{position:absolute;inset:0;opacity:.05;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Ccircle cx='40' cy='40' r='30' fill='none' stroke='%23fff' stroke-width='1'/%3E%3C/svg%3E");}
+  .impact-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;}
+  .about-image-wrap{position:relative;}
+  .about-image-main{width:100%;height:500px;object-fit:cover;border-radius:var(--radius-lg);display:block;background:url('assets/img_01.jpg') center/cover;}
+  .about-image-card{position:absolute;bottom:-28px;right:-28px;background:var(--white);border-radius:var(--radius-md);padding:20px 24px;box-shadow:var(--shadow);border:1px solid var(--sand);min-width:190px;}
+  .about-card-num{font-family:'Fraunces',serif;font-size:2.4rem;font-weight:700;color:var(--forest);line-height:1;}
+  .about-card-label{font-size:.82rem;color:var(--text-light);margin-top:4px;}
+  .about-image-badge{position:absolute;top:24px;left:-20px;background:var(--forest);color:var(--white);border-radius:var(--radius-md);padding:12px 18px;box-shadow:var(--shadow);}
+  .about-badge-year{font-family:'Fraunces',serif;font-size:1.6rem;font-weight:700;line-height:1;}
+  .about-badge-text{font-size:.75rem;opacity:.7;margin-top:2px;}
+  .about-pillars{display:flex;flex-direction:column;gap:16px;margin-top:40px;}
+  .pillar{display:flex;gap:16px;align-items:flex-start;padding:20px;background:var(--white);border-radius:var(--radius-md);border:1px solid var(--sand);transition:var(--transition);}
+  .pillar:hover{box-shadow:var(--shadow);transform:translateX(4px);}
+  .pillar-icon{width:44px;height:44px;background:var(--forest);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:20px;}
+  .pillar-title{font-family:'Fraunces',serif;font-size:1.05rem;font-weight:600;color:var(--forest);}
+  .pillar-desc{font-size:.87rem;color:var(--text-light);line-height:1.6;margin-top:4px;}
+  .programs-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:56px;}
+  .news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+  .news-filters{display:flex;gap:8px;flex-wrap:wrap;}
+  .filter-btn{padding:8px 18px;border-radius:50px;border:1.5px solid var(--sand);background:var(--white);color:var(--text-light);font-size:.85rem;cursor:pointer;transition:var(--transition);font-family:'DM Sans',sans-serif;font-weight:500;}
+  .filter-btn.active,.filter-btn:hover{border-color:var(--forest);background:var(--forest);color:var(--white);}
+  @media(max-width:1024px){.impact-grid{grid-template-columns:repeat(2,1fr);}.news-grid{grid-template-columns:1fr 1fr;}}
+  @media(max-width:768px){.about-grid{grid-template-columns:1fr;gap:40px;}.about-image-main{height:300px;}.about-image-card{right:0;bottom:-20px;}.about-image-badge{left:0;}.news-grid{grid-template-columns:1fr;}}
+  @media(max-width:480px){.impact-grid{grid-template-columns:1fr;}}
+</style>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-texture"></div>
+  <div class="container">
+    <div class="hero-content">
+      <h1 class="hero-title">Restoring <em>Ecosystems,</em><br>Empowering Communities</h1>
+      <p class="hero-desc">A community-rooted NGO registered under the NGO Act No. 24 of 2002 — linking conservation with community development to address environmental degradation and rural poverty across Tanzania.</p>
+      <div class="hero-buttons">
+        <a href="contact/index.html" class="btn btn-accent">Get Involved →</a>
+        <a href="about/index.html" class="btn btn-outline-white">Learn More</a>
+      </div>
+      <div class="hero-stats">
+        <div><div class="hero-stat-num" id="c1">0</div><div class="hero-stat-label">Mangrove Seedlings Planted</div></div>
+        <div><div class="hero-stat-num" id="c2">0</div><div class="hero-stat-label">Hectares Restored</div></div>
+        <div><div class="hero-stat-num" id="c3">0</div><div class="hero-stat-label">Fruit &amp; Shade Seedlings</div></div>
+        <div><div class="hero-stat-num" id="c4">500+</div><div class="hero-stat-label">Youth &amp; Women Empowered</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll"><div class="scroll-line"></div>Scroll</div>
+</section>
+
+<!-- ABOUT PREVIEW -->
+<section class="section" style="background:var(--cream);">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image-wrap reveal">
+        <div class="about-image-main"></div>
+        <div class="about-image-badge"><div class="about-badge-year">Mangrove</div><div class="about-badge-text">Restoration</div></div>
+        <div class="about-image-card"><div class="about-card-num">288.8</div><div class="about-card-label">Hectares of Mangrove<br>Restored</div></div>
+      </div>
+      <div class="reveal reveal-delay-1">
+        <div class="section-label">Who We Are</div>
+        <h2 class="section-title">Rooted in Kilwa,<br>Growing for Tanzania</h2>
+        <p class="section-subtitle">TAMCO is a community-rooted NGO based in Kilwa District, Lindi Region, registered under the NGO Act No. 24 of 2002 (No. 8442) — operating across Tanzania to link conservation with community development.</p>
+        <div class="about-pillars" style="margin-top:32px;">
+          <div class="pillar"><div class="pillar-icon">🌿</div><div><div class="pillar-title">About TAMCO</div><div class="pillar-desc">Founded to address the dual challenges of environmental degradation and rural poverty by linking conservation with community development.</div></div></div>
+          <div class="pillar"><div class="pillar-icon">🎯</div><div><div class="pillar-title">Our Mission</div><div class="pillar-desc">To enhance sustainable livelihoods and prevent biodiversity loss by advocating for responsible land use through community outreach and research.</div></div></div>
+          <div class="pillar"><div class="pillar-icon">🌍</div><div><div class="pillar-title">Our Vision</div><div class="pillar-desc">A thriving community empowered through sustainable agroforestry and marine conservation practices for future generations.</div></div></div>
+        </div>
+        <a href="about/index.html" class="btn btn-primary" style="margin-top:32px;">Read Our Full Story →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMS PREVIEW -->
+<section class="section" id="programs-home">
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px;margin-bottom:40px;">
+      <div class="reveal"><div class="section-label">What We Do</div><h2 class="section-title">Our Programs</h2></div>
+      <a href="programs/index.html" class="btn btn-secondary reveal">View All Programs</a>
+    </div>
+    <div class="programs-grid" id="programs-grid"></div>
+  </div>
+</section>
+
+<!-- IMPACT -->
+<section class="section" id="impact-section">
+  <div class="impact-bg"></div>
+  <div class="container" style="position:relative;z-index:1;">
+    <div style="text-align:center;max-width:640px;margin:0 auto 64px;" class="reveal">
+      <div class="section-label" style="justify-content:center;color:var(--mint);"><span style="background:var(--mint);width:24px;height:2px;display:block;"></span>Our Impact</div>
+      <h2 class="section-title" style="color:var(--white);">Numbers That Tell Our Story</h2>
+      <p style="color:rgba(255,255,255,.6);margin-top:16px;line-height:1.7;">A decade of work measured in restored ecosystems, empowered farmers, and thriving communities.</p>
+    </div>
+    <div class="impact-grid">
+      <div class="impact-card reveal"><span class="impact-icon">🌱</span><div class="impact-num"><span id="i1">0</span>K+</div><div class="impact-label">Mangrove Seedlings Planted</div></div>
+      <div class="impact-card reveal reveal-delay-1"><span class="impact-icon">🌊</span><div class="impact-num"><span id="i2">0</span>.8 ha</div><div class="impact-label">Mangrove Forest Restored</div></div>
+      <div class="impact-card reveal reveal-delay-2"><span class="impact-icon">🌳</span><div class="impact-num"><span id="i3">0</span>K+</div><div class="impact-label">Fruit &amp; Shade Seedlings</div></div>
+      <div class="impact-card reveal reveal-delay-3"><span class="impact-icon">👩‍🌾</span><div class="impact-num"><span id="i4">500</span>+</div><div class="impact-label">Youth &amp; Women Empowered</div></div>
+    </div>
+    <div style="text-align:center;margin-top:48px;"><a href="impact/index.html" class="btn btn-outline-white">View Full Impact Report →</a></div>
+  </div>
+</section>
+
+<!-- NEWS PREVIEW -->
+<section class="section" style="background:var(--cream);">
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px;margin-bottom:32px;">
+      <div class="reveal"><div class="section-label">Latest Updates</div><h2 class="section-title">News &amp; Events</h2></div>
+      <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;">
+        <div class="news-filters reveal">
+          <button class="filter-btn active" onclick="filterNews('all',this)">All</button>
+          <button class="filter-btn" onclick="filterNews('event',this)">Events</button>
+          <button class="filter-btn" onclick="filterNews('field',this)">Field Activities</button>
+          <button class="filter-btn" onclick="filterNews('announcement',this)">Announcements</button>
+        </div>
+        <a href="news/index.html" class="btn btn-secondary reveal">All News</a>
+      </div>
+    </div>
+    <div class="news-grid" id="news-grid"></div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-banner">
+  <div class="container">
+    <div class="section-label" style="justify-content:center;color:var(--mint);"><span style="background:var(--mint);width:24px;height:2px;display:block;"></span>Take Action</div>
+    <h2 class="cta-title">Join Us in Restoring <em>Nature</em></h2>
+    <p class="cta-desc">Whether you donate, volunteer, or partner — every contribution plants seeds for a healthier Tanzania.</p>
+    <div class="cta-buttons">
+      <a class="btn btn-accent" href="contact/index.html">❤ Donate</a>
+      <a class="btn btn-outline-white" href="contact/index.html">✋ Volunteer</a>
+      <a class="btn" style="background:rgba(255,255,255,.15);color:white;border:1.5px solid rgba(255,255,255,.4);" href="contact/index.html">🤝 Partner With Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-logo">
+          <img src="assets/img_02.png" alt="TAMCO Logo">
+          <span class="footer-brand-name">TAMCO</span>
+        </div>
+        <p class="footer-desc">Tanzania Agroforestry &amp; Marine Conservation Organisation — enhancing sustainable livelihoods and preventing biodiversity loss through responsible land use and community outreach across Tanzania.</p>
+        <div class="footer-socials">
+          <a class="social-btn" href="#" title="Facebook">f</a>
+          <a class="social-btn" href="#" title="Twitter">𝕏</a>
+          <a class="social-btn" href="#" title="Instagram">◎</a>
+          <a class="social-btn" href="#" title="LinkedIn">in</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about/index.html">About Us</a></li>
+          <li><a href="programs/index.html">Programs</a></li>
+          <li><a href="impact/index.html">Our Impact</a></li>
+          <li><a href="news/index.html">News &amp; Events</a></li>
+          <li><a href="contact/index.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Programs</div>
+        <ul class="footer-links">
+          <li><a href="programs/agriculture.html">Smart Agriculture</a></li>
+          <li><a href="programs/mangrove.html">Mangrove Restoration</a></li>
+          <li><a href="programs/agroforestry.html">Agroforestry</a></li>
+          <li><a href="programs/livelihood.html">Livelihood Support</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Newsletter</div>
+        <p class="newsletter-label">Get TAMCO updates monthly.</p>
+        <div class="newsletter-form">
+          <input class="newsletter-input" type="email" id="newsletter-email" placeholder="Your email">
+          <button class="newsletter-submit" onclick="subscribeNewsletter()">Join</button>
+        </div>
+        <div id="newsletter-success" style="display:none;color:var(--mint);font-size:.82rem;margin-top:10px;">✓ You're subscribed!</div>
+        <div style="margin-top:28px;">
+          <div class="footer-col-title">Contact</div>
+          <div class="footer-contact-item"><div><strong>Address</strong>Kilwa District, Lindi Region, Tanzania</div></div>
+          <div class="footer-contact-item"><div><strong>Email</strong>info@tamco.or.tz</div></div>
+          <div class="footer-contact-item"><div><strong>Phone</strong>+255 755 070 283</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-text">© 2025 TAMCO – Tanzania Agroforestry &amp; Marine Conservation Organisation. Reg. No. 8442.</div>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="assets/main.js"></script>
+<script>
+// Hero counters
+setTimeout(() => {
+  animateCounter(document.getElementById('c1'), 486509, n => n.toLocaleString());
+  animateCounter(document.getElementById('c2'), 288, n => n);
+  animateCounter(document.getElementById('c3'), 5700, n => n.toLocaleString());
+}, 600);
+
+// Impact counters on scroll
+const impactObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if(e.isIntersecting){
+      animateCounter(document.getElementById('i1'), 486, n => n);
+      animateCounter(document.getElementById('i2'), 288, n => n);
+      animateCounter(document.getElementById('i3'), 5, n => n);
+      impactObs.disconnect();
+    }
+  });
+}, {threshold:0.2});
+const impSec = document.getElementById('impact-section');
+if(impSec) impactObs.observe(impSec);
+
+// Load programs (show first 4)
+fetch('data/programs.json').then(r=>r.json()).then(d => {
+  const items = d.items.slice(0,4);
+  document.getElementById('programs-grid').innerHTML = items.map((p,i) => `
+    <div class="program-card reveal${i>0?' reveal-delay-'+Math.min(i,3):''}">
+      <div class="program-image" style="background-image:url('${p.image}')"><span class="program-tag">${p.tag}</span></div>
+      <div class="program-body">
+        <h3 class="program-title">${p.title}</h3>
+        <p class="program-desc">${p.description}</p>
+        <ul class="program-bullets">${(p.bullets||[]).map(b=>`<li>${b}</li>`).join('')}</ul>
+        <a href="programs/${p.id}.html" class="program-link">Learn More <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+    </div>`).join('');
+  document.querySelectorAll('#programs-grid .reveal').forEach(el => revealObserver.observe(el));
+});
+
+// Load news (show 3)
+let newsData = [];
+fetch('data/news.json').then(r=>r.json()).then(d => {
+  newsData = d.items;
+  renderNews('all');
+});
+function formatDate(s) {
+  if(/^\d{4}-\d{2}-\d{2}/.test(s)) return new Date(s).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
+  return s;
+}
+function renderNews(filter) {
+  const items = filter==='all' ? newsData : newsData.filter(n=>n.category===filter);
+  document.getElementById('news-grid').innerHTML = items.slice(0,3).map(n => `
+    <div class="news-card" onclick="location.href='news/article.html?id=${n.id}'">
+      <div class="news-image" style="background-image:url('${n.image}')"><span class="news-category">${n.categoryLabel}</span></div>
+      <div class="news-body">
+        <div class="news-date">📅 ${formatDate(n.date)}</div>
+        <h3 class="news-title">${n.title}</h3>
+        <p class="news-excerpt">${n.excerpt}</p>
+        <span class="news-read-more">Read More <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+      </div>
+    </div>`).join('');
+}
+function filterNews(cat,btn) {
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  renderNews(cat);
+}
+</script>
+</body></html>

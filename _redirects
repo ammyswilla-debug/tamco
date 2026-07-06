@@ -1,0 +1,9 @@
+# www to non-www
+https://www.tamco.or.tz/* https://tamco.or.tz/:splat 301!
+
+# Clean URL redirects
+/about  /about/index.html  200
+/programs  /programs/index.html  200
+/impact  /impact/index.html  200
+/news  /news/index.html  200
+/contact  /contact/index.html  200

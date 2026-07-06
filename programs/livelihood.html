@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Livelihood Support Program | TAMCO Tanzania</title>
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<script defer src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+</head><body><div id="search-overlay"><div class="search-box"><div style="display:flex;align-items:center;gap:12px;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6b7c70" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg><input type="text" id="search-input" placeholder="Search TAMCO..." autocomplete="off"><button onclick="closeSearch()" style="background:none;border:none;cursor:pointer;color:#6b7c70;font-size:1.4rem;line-height:1;">x</button></div><div class="search-results" id="search-results"></div></div></div>
+<div class="mobile-nav-overlay" id="mobile-nav-overlay" onclick="closeMobileNav()"></div>
+<div class="mobile-nav-panel" id="mobile-nav-panel">
+  <button class="mobile-nav-close" onclick="closeMobileNav()">x</button>
+  <a class="mobile-nav-link" href="../index.html">Home</a>
+  <div class="mobile-nav-divider"></div>
+  <div class="mobile-nav-group-title">About</div>
+  <a class="mobile-nav-sublink" href="../about/index.html">About Us</a>
+  <a class="mobile-nav-sublink" href="../about/mission.html">Our Mission</a>
+  <a class="mobile-nav-sublink" href="../about/vision.html">Our Vision</a>
+  <div class="mobile-nav-divider"></div>
+  <div class="mobile-nav-group-title">Programs</div>
+  <a class="mobile-nav-sublink" href="../programs/index.html">All Programs</a>
+  <a class="mobile-nav-sublink" href="../programs/agriculture.html">Smart Agriculture</a>
+  <a class="mobile-nav-sublink" href="../programs/mangrove.html">Mangrove Restoration</a>
+  <a class="mobile-nav-sublink" href="../programs/agroforestry.html">Agroforestry</a>
+  <a class="mobile-nav-sublink" href="../programs/livelihood.html">Livelihood Support</a>
+  <div class="mobile-nav-divider"></div>
+  <a class="mobile-nav-link" href="../impact/index.html">Impact</a>
+  <a class="mobile-nav-link" href="../news/index.html">News & Events</a>
+  <a class="mobile-nav-link" href="../contact/index.html">Contact</a>
+  <div class="mobile-nav-divider"></div>
+  <a class="btn btn-accent" href="../contact/index.html" style="justify-content:center;margin-top:8px;">Get Involved</a>
+</div>
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo">
+      <img src="../assets/img_02.png" alt="TAMCO Logo">
+      <div class="nav-logo-text"><span class="nav-logo-name">TAMCO</span><span class="nav-logo-sub">Tanzania - Conservation</span></div>
+    </a>
+    <ul class="nav-menu">
+      <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+      <li class="nav-item has-dropdown">
+        <a class="nav-link" href="../about/index.html">About <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></a>
+        <div class="dropdown">
+          <a href="../about/index.html">About Us</a>
+          <a href="../about/mission.html">Our Mission</a>
+          <a href="../about/vision.html">Our Vision</a>
+        </div>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a class="nav-link active" href="../programs/index.html">Programs <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></a>
+        <div class="dropdown">
+          <a href="../programs/agriculture.html">Smart Agriculture</a>
+          <a href="../programs/mangrove.html">Mangrove Restoration</a>
+          <a href="../programs/agroforestry.html">Agroforestry</a>
+          <a href="../programs/livelihood.html">Livelihood Support</a>
+        </div>
+      </li>
+      <li class="nav-item"><a class="nav-link" href="../impact/index.html">Impact</a></li>
+      <li class="nav-item"><a class="nav-link" href="../news/index.html">News &amp; Events</a></li>
+      <li class="nav-item"><a class="nav-link" href="../contact/index.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-search-btn" onclick="openSearch()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button>
+      <a href="../contact/index.html" class="btn btn-accent nav-cta">Get Involved</a>
+    </div>
+    <button class="hamburger" onclick="openMobileNav()"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<style>
+.prog-detail-grid{display:grid;grid-template-columns:2fr 1fr;gap:48px;align-items:start;}
+.prog-hero-img{width:100%;height:400px;border-radius:var(--radius-lg);background:url('../assets/img_03.jpg') center/cover;margin-bottom:40px;}
+.prog-sidebar{background:var(--cream);border-radius:var(--radius-lg);padding:28px;position:sticky;top:90px;}
+.prog-sidebar-title{font-family:"Fraunces",serif;font-size:1rem;font-weight:600;color:var(--forest);margin-bottom:16px;}
+.related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px;}
+.prose p{margin-bottom:16px;line-height:1.8;color:var(--text-mid);font-size:.97rem;}
+.prose ul{margin:8px 0 20px 20px;}
+.prose ul li{margin-bottom:8px;line-height:1.7;color:var(--text-mid);font-size:.95rem;}
+.prose strong{color:var(--forest);}
+@media(max-width:900px){.prog-detail-grid{grid-template-columns:1fr;}.prog-sidebar{position:static;}.related-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:600px){.related-grid{grid-template-columns:1fr;}}
+</style>
+<div class="page-hero">
+  <div class="container page-hero-content">
+    <div class="page-hero-breadcrumb"><a href="../index.html">Home</a> &rsaquo; <a href="index.html">Programs</a> &rsaquo; <span>Livelihood Support</span></div>
+    <h1>Livelihood Support Program</h1>
+    <p>Providing training, microfinance and market access to help communities build sustainable income streams from conservation activities.</p>
+  </div>
+</div>
+<section class="section" style="background:var(--cream);">
+  <div class="container">
+    <div class="prog-detail-grid">
+      <div class="reveal">
+        <div class="prog-hero-img"></div>
+        <div class="prose"><p>TAMCO's Livelihood Support program ensures that conservation activities translate into real, lasting economic benefits for communities. By providing training, microfinance, and market access, TAMCO helps families build sustainable income streams directly linked to environmental stewardship.</p><p>The program recognises that long-term conservation success depends on communities having viable economic alternatives — making livelihoods and ecosystems mutually reinforcing rather than competing priorities.</p><p>Key activities:<br>• Microfinance and savings group formation for women and youth<br>• Training in business skills and financial management<br>• Market linkages for conservation products (honey, timber, fruit)<br>• Vocational skills training tied to agroforestry and marine conservation<br>• Income generation from mangrove-related products and ecotourism<br>• Connecting communities to regional and national markets</p><p>Through this program, TAMCO empowers communities — especially women and youth — to become active stewards of their environment while securing new and sustainable income opportunities.</p></div>
+      </div>
+      <div class="reveal reveal-delay-1">
+        <div class="prog-sidebar">
+          <div class="prog-sidebar-title">Key Activities</div>
+          <ul style="list-style:none;padding:0;"><li style="display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--sand);font-size:.88rem;color:var(--text-mid);"><span style="color:var(--leaf);font-size:1.1rem;margin-top:1px;">&#10003;</span>Microfinance & savings groups</li><li style="display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--sand);font-size:.88rem;color:var(--text-mid);"><span style="color:var(--leaf);font-size:1.1rem;margin-top:1px;">&#10003;</span>Market linkages for conservation products</li><li style="display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--sand);font-size:.88rem;color:var(--text-mid);"><span style="color:var(--leaf);font-size:1.1rem;margin-top:1px;">&#10003;</span>Vocational skills training</li><li style="display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--sand);font-size:.88rem;color:var(--text-mid);"><span style="color:var(--leaf);font-size:1.1rem;margin-top:1px;">&#10003;</span>Women & youth income programmes</li></ul>
+          <a href="../contact/index.html" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:20px;">Get Involved &rarr;</a>
+          <a href="../impact/index.html" class="btn btn-secondary" style="width:100%;justify-content:center;margin-top:12px;">See Our Impact</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="reveal" style="margin-bottom:32px;"><div class="section-label">Other Programs</div><h2 class="section-title">Explore More</h2></div>
+    <div class="related-grid"><a href="agriculture.html" class="program-card" style="text-decoration:none;display:block;"><div class="program-image" style="background-image:url('../assets/img_03.jpg')"><span class="program-tag">Smart Agriculture</span></div><div class="program-body"><h3 class="program-title">Smart Agriculture</h3><p class="program-desc">Introducing climate-smart farming practices that boost yields while conserving soil, water, and biodiversity across Tanzanian smallholder communities.</p><span class="program-link">Learn More &rarr;</span></div></a><a href="mangrove.html" class="program-card" style="text-decoration:none;display:block;"><div class="program-image" style="background-image:url('../assets/img_03.jpg')"><span class="program-tag">Marine Conservation</span></div><div class="program-body"><h3 class="program-title">Mangrove Restoration</h3><p class="program-desc">Rehabilitating Tanzania's degraded mangrove ecosystems through community-led planting campaigns and coastal fisheries protection programs.</p><span class="program-link">Learn More &rarr;</span></div></a><a href="agroforestry.html" class="program-card" style="text-decoration:none;display:block;"><div class="program-image" style="background-image:url('../assets/img_04.jpg')"><span class="program-tag">Agroforestry</span></div><div class="program-body"><h3 class="program-title">Agroforestry & Forest Conservation</h3><p class="program-desc">Integrating indigenous trees with food crops to restore degraded lands, sequester carbon, and provide sustainable timber and non-timber forest products.</p><span class="program-link">Learn More &rarr;</span></div></a></div>
+  </div>
+</section>
+<section class="cta-banner">
+  <div class="container">
+    <h2 class="cta-title">Support <em>Livelihood Support</em></h2>
+    <p class="cta-desc">Your contribution — as a donor, volunteer, or partner — makes this program possible.</p>
+    <div class="cta-buttons"><a class="btn btn-accent" href="../contact/index.html">Contact Us &rarr;</a><a class="btn btn-outline-white" href="index.html">All Programs</a></div>
+  </div>
+</section>
+
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-logo"><img src="../assets/img_02.png" alt="TAMCO Logo"><span class="footer-brand-name">TAMCO</span></div>
+        <p class="footer-desc">Tanzania Agroforestry &amp; Marine Conservation Organisation - enhancing sustainable livelihoods and preventing biodiversity loss across Tanzania.</p>
+        <div class="footer-socials"><a class="social-btn" href="#">f</a><a class="social-btn" href="#">X</a><a class="social-btn" href="#">in</a></div>
+      </div>
+      <div>
+        <div class="footer-col-title">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="../index.html">Home</a></li><li><a href="../about/index.html">About Us</a></li>
+          <li><a href="../programs/index.html">Programs</a></li><li><a href="../impact/index.html">Impact</a></li>
+          <li><a href="../news/index.html">News</a></li><li><a href="../contact/index.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Programs</div>
+        <ul class="footer-links">
+          <li><a href="../programs/agriculture.html">Smart Agriculture</a></li>
+          <li><a href="../programs/mangrove.html">Mangrove Restoration</a></li>
+          <li><a href="../programs/agroforestry.html">Agroforestry</a></li>
+          <li><a href="../programs/livelihood.html">Livelihood Support</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <div class="footer-contact-item"><div><strong>Address</strong>Kilwa District, Lindi Region, Tanzania</div></div>
+        <div class="footer-contact-item"><div><strong>Email</strong>info@tamco.or.tz</div></div>
+        <div class="footer-contact-item"><div><strong>Phone</strong>+255 755 070 283</div></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-text">&copy; 2025 TAMCO - Tanzania Agroforestry &amp; Marine Conservation Organisation. Reg. No. 8442.</div>
+      <div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms of Use</a></div>
+    </div>
+  </div>
+</footer><script src="../assets/main.js"></script></body></html>
