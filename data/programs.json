@@ -4,7 +4,7 @@
       "id": "agriculture",
       "tag": "Smart Agriculture",
       "title": "Smart Agriculture",
-      "image": "assets/img_03.jpg",
+      "image": "/assets/img_3890.jpg",
       "description": "Introducing climate-smart farming practices that boost yields while conserving soil, water, and biodiversity across Tanzanian smallholder communities.",
       "bullets": [
         "Drought-resistant crop varieties",
@@ -19,7 +19,7 @@
       "id": "mangrove",
       "tag": "Marine Conservation",
       "title": "Mangrove Restoration",
-      "image": "assets/img_03.jpg",
+      "image": "/assets/img_01.jpg",
       "description": "Rehabilitating Tanzania's degraded mangrove ecosystems through community-led planting campaigns and coastal fisheries protection programs.",
       "bullets": [
         "Community nursery establishment",
@@ -49,10 +49,9 @@
       "id": "livelihood",
       "tag": "Livelihood Support",
       "title": "Livelihood Support",
-      "image": "assets/img_03.jpg",
-      "description": "Providing training, microfinance and market access to help communities build sustainable income streams from conservation activities.",
+      "image": "/assets/img_4719.jpg",
+      "description": "Providing training and market access to help communities build sustainable income streams from conservation activities.",
       "bullets": [
-        "Microfinance & savings groups",
         "Market linkages for conservation products",
         "Vocational skills training",
         "Women & youth income programmes"
